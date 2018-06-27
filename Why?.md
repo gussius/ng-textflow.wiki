@@ -1,5 +1,5 @@
 ## The reason why
-I originally wanted to make a pick-a-path style text adventure in angular. But with the natural look and feel of a real book, and the actual hands on process of rolling dice, flipping pages, writing notes, and chosing what page to turn to; unconstrained by game logic as such.
+I originally wanted to make a pick-a-path style text adventure in angular, but with the natural look and feel of a real book, and the actual hands on process of rolling dice, flipping pages, writing notes, and chosing what page to turn to; unconstrained by game logic as such.
 
 <p align="center">
   <img src="https://drive.google.com/uc?export=download&id=1_2Nwzi1rkQxp9MQh7MzOlUh_Ar7qgr8b" width="600px">
